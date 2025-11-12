@@ -1,0 +1,1 @@
+carregue imagens com títulos criando "deck(s)" de cartas com "título" no verso. clique para virar a carta. Sugestão: use para auxiliar na memorização de vocabulário.
